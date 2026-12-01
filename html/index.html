@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Explore JustcallmeDawn’s character artwork and draft a commission inquiry."
+    >
+    <title>JustcallmeDawn | Art Commissions</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/site.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Header and navigation -->
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="#main">
+          <span aria-hidden="true">✦</span> JustcallmeDawn
+        </a>
+
+        <nav aria-label="Main navigation">
+          <a href="#gallery">Gallery</a>
+          <a href="#options">Options</a>
+          <a href="#faq">FAQ</a>
+          <a href="pricing.html">Pricing</a>
+        </nav>
+
+        <a class="button outline" href="#request">Start a request</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Introduction and featured artwork -->
+      <section class="hero wrap">
+        <div class="intro">
+          <p class="eyebrow">ART COMMISSIONS</p>
+          <h1>Your character,<br> <em>drawn by Dawn.</em></h1>
+
+          <p class="lead">
+            From an expressive portrait to a full character design, explore Dawn’s
+            art and put together an inquiry for your own character.
+          </p>
+
+          <div class="actions">
+            <a class="button" href="#request">Plan your commission</a>
+            <a class="quiet" href="#gallery">Browse artwork</a>
+          </div>
+        </div>
+
+        <figure class="feature">
+          <div class="frame">
+            <img
+              src="../art/ember.jpg"
+              alt="Painted portrait of a horned character with pale pink curls and gold jewelry"
+              fetchpriority="high"
+            >
+          </div>
+
+          <figcaption>
+            <span>Featured portrait</span>
+            <a href="https://toyhou.se/JustcallmeDawn/art">
+              JustcallmeDawn on Toyhouse
+            </a>
+          </figcaption>
+
+          <span class="spark" aria-hidden="true">✧</span>
+        </figure>
+      </section>
+
+      <!-- Commission shortcuts -->
+      <div class="offer-strip">
+        <div class="wrap">
+          <a href="#options" data-option="Portrait">Portraits</a>
+          <a href="#options" data-option="Full body">Full-body art</a>
+          <a href="#options" data-option="Character study">Character studies</a>
+        </div>
+      </div>
+
+      <!-- Artwork galleries -->
+      <section class="gallery" id="gallery">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">PORTFOLIO</p>
+              <h2>Selected artwork</h2>
+            </div>
+          </div>
+
+          <div class="grid gallery-collections">
+            <button
+              class="piece"
+              type="button"
+              data-collection="portrait"
+              aria-haspopup="dialog"
+            >
+              <img src="../art/ember.jpg" alt="" loading="lazy">
+              <span>Humanoid Portrait</span>
+            </button>
+
+            <button
+              class="piece"
+              type="button"
+              data-collection="reference"
+              aria-haspopup="dialog"
+            >
+              <img src="../art/full.png" alt="" loading="lazy">
+              <span>Reference Sheets</span>
+            </button>
+
+            <button
+              class="piece"
+              type="button"
+              data-collection="sketch"
+              aria-haspopup="dialog"
+            >
+              <img src="../art/outfit.png" alt="" loading="lazy">
+              <span>Sketches</span>
+            </button>
+
+            <button
+              class="piece"
+              type="button"
+              data-collection="full"
+              aria-haspopup="dialog"
+            >
+              <img src="../art/study.png" alt="" loading="lazy">
+              <span>Full Bodies</span>
+            </button>
+          </div>
+
+          <a class="quiet" href="https://toyhou.se/JustcallmeDawn/art">
+            See the full Toyhouse gallery
+          </a>
+        </div>
+      </section>
+
+      <!-- Commission options -->
+      <section class="wrap block" id="options">
+        <p class="eyebrow">COMMISSION INQUIRIES</p>
+        <h2>What are you looking for?</h2>
+        <p class="lead">
+          Ask Dawn about availability, pricing, and turnaround for your project.
+        </p>
+
+        <div class="options">
+          <article>
+            <h3>Portrait</h3>
+            <p>A close-up that focuses on expression, colors, and character details.</p>
+            <button class="quiet" type="button" data-option="Portrait">
+              Select portrait
+            </button>
+          </article>
+
+          <article>
+            <h3>Full body</h3>
+            <p>A head-to-toe illustration that shows the outfit, silhouette, and pose.</p>
+            <button class="quiet" type="button" data-option="Full body">
+              Select full body
+            </button>
+          </article>
+
+          <article>
+            <h3>Character study</h3>
+            <p>A way to explore outfits, expressions, or design ideas for a character.</p>
+            <button class="quiet" type="button" data-option="Character study">
+              Select character study
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <!-- Inquiry form and live preview -->
+      <section class="request" id="request">
+        <div class="wrap request-layout">
+          <div>
+            <p class="eyebrow">REQUEST BUILDER</p>
+            <h2>Tell Dawn about your character.</h2>
+            <p class="lead">
+              Build a short brief, then copy it into a Toyhouse message to Dawn.
+            </p>
+
+            <figure class="live-preview">
+              <figcaption>Inquiry preview</figcaption>
+              <p id="live-draft"></p>
+            </figure>
+          </div>
+
+          <form id="brief">
+            <label for="type">Commission type</label>
+            <select name="type" id="type" required>
+              <option value="">Choose a type</option>
+              <option>Portrait</option>
+              <option>Full body</option>
+              <option>Character study</option>
+              <option>Something else</option>
+            </select>
+
+            <label for="character">Character or project name</label>
+            <input name="character" id="character" maxlength="100" required>
+
+            <label for="references">Reference link <small>(optional)</small></label>
+            <input name="references" id="references" type="url" placeholder="https://…">
+
+            <label for="details">What would you like drawn?</label>
+            <textarea
+              name="details"
+              id="details"
+              rows="4"
+              maxlength="2000"
+              required
+              placeholder="Tell Dawn about the pose, mood, outfit, or details you have in mind."
+            ></textarea>
+
+            <button class="button" type="submit">Build my draft</button>
+
+            <div id="result" hidden>
+              <label for="draft">Your message draft</label>
+              <textarea id="draft" rows="8" readonly></textarea>
+
+              <div class="actions">
+                <button class="button outline" id="copy" type="button">
+                  Copy draft
+                </button>
+                <a class="quiet" href="https://toyhou.se/JustcallmeDawn">
+                  Open Dawn’s Toyhouse profile
+                </a>
+              </div>
+
+              <p id="copy-status" role="status"></p>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Frequently asked questions -->
+      <section class="wrap block faq" id="faq">
+        <p class="eyebrow">BEFORE YOU REQUEST</p>
+        <h2>Common questions</h2>
+
+        <details>
+          <summary>How much does a commission cost?</summary>
+          <p>Include your preferred art type and project details so Dawn can give you a quote.</p>
+        </details>
+
+        <details>
+          <summary>What should I include in my references?</summary>
+          <p>
+            Share a character sheet or a link to existing artwork. Mention any
+            details that need to be accurate, such as markings, accessories, or colors.
+          </p>
+        </details>
+
+        <details>
+          <summary>Can I ask about a deadline or commercial use?</summary>
+          <p>
+            Include your deadline and intended use in the inquiry so you can
+            confirm timing and permissions with Dawn.
+          </p>
+        </details>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap nav">
+        <a class="brand" href="#main">
+          <span aria-hidden="true">✦</span> JustcallmeDawn
+        </a>
+        <a href="https://toyhou.se/JustcallmeDawn/art">
+          Artwork by JustcallmeDawn · Toyhouse
+        </a>
+      </div>
+    </footer>
+
+    <!-- Pop-up artwork viewer -->
+    <dialog id="lightbox" aria-labelledby="art-title">
+      <div class="dialog-top">
+        <h2 id="art-title"></h2>
+
+        <form method="dialog">
+          <button class="quiet" type="submit" autofocus>Close</button>
+        </form>
+      </div>
+
+      <figure class="gallery-view">
+        <img id="large-art" alt="">
+        <figcaption id="art-caption" aria-live="polite"></figcaption>
+      </figure>
+
+      <div class="dialog-nav">
+        <button id="prev" class="quiet" type="button">Previous</button>
+        <button id="next" class="quiet" type="button">Next</button>
+      </div>
+
+      <a class="quiet gallery-source" href="https://toyhou.se/JustcallmeDawn/art">
+        Browse Dawn’s artwork on Toyhouse
+      </a>
+    </dialog>
+  </body>
+</html>
