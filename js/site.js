@@ -4,55 +4,55 @@ const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 // Artwork and collections
 const artwork = {
   portrait: [
-    '../art/ember.jpg',
+    '../img/ember.jpg',
     'Horned character with pale pink curls and gold jewelry',
   ],
   reference: [
-    '../art/full.png',
+    '../img/full.png',
     'Reference sheet with front and back views of a white-winged character',
   ],
   outfit: [
-    '../art/outfit.png',
+    '../img/outfit.png',
     'Feline character outfit sheet with full-body poses and small sketches',
   ],
   winged: [
-    '../art/study.png',
+    '../img/study.png',
     'Dark winged character with a full-body pose and expression sketches',
   ],
   greenPortrait: [
-    '../art/green-portrait.webp',
+    '../img/green-portrait.webp',
     'Green-skinned character against a blue and gold background',
   ],
   pinkPortrait: [
-    '../art/pink-portrait.webp',
+    '../img/pink-portrait.webp',
     'Painted portrait with pink curls against a dark background',
   ],
   braidedPortrait: [
-    '../art/braided-portrait.webp',
+    '../img/braided-portrait.webp',
     'Horned character with pink braids',
   ],
   bluePortrait: [
-    '../art/blue-portrait.webp',
+    '../img/blue-portrait.webp',
     'Cat-eared character wearing blue',
   ],
   wingedReference: [
-    '../art/winged-reference.webp',
+    '../img/winged-reference.webp',
     'Reference sheet with winged characters and alternate forms',
   ],
   hornedSketch: [
-    '../art/horned-sketch.webp',
+    '../img/horned-sketch.webp',
     'Line sketch of a horned character',
   ],
   pencilSketches: [
-    '../art/pencil-sketches.webp',
+    '../img/pencil-sketches.webp',
     'Pencil sketches of several characters',
   ],
   wingedFullBody: [
-    '../art/winged-full-body.webp',
+    '../img/winged-full-body.webp',
     'White-winged character in a dynamic full-body pose',
   ],
   felineFullBody: [
-    '../art/feline-full-body.webp',
+    '../img/feline-full-body.webp',
     'Brown feline character shown head to toe',
   ],
 };
